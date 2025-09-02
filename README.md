@@ -53,4 +53,4 @@ Este projeto realiza automações utilizando Selenium para manipulação de mapa
 ---
 
 Desenvolvido por Welington Gulinelli.
-# Automacao-Maps-Selenium-Tkinter
+

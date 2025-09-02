@@ -22,7 +22,7 @@ Este projeto realiza automações utilizando Selenium para manipulação de mapa
 ## Instalação
 1. **Clone o repositório:**
    ```bash
-   git clone <URL_DO_REPOSITORIO>
+   git clone https://github.com/WelingtonGulinelli/Automacao-Maps-Selenium-Tkinter.git
    cd "Maps + Selenium + Tkinter"
    ```
 2. **Crie e ative um ambiente virtual (opcional, mas recomendado):**
